@@ -1,0 +1,316 @@
+
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+}
+
+
+/* =====================================
+   AUTHENTICATION PAGES
+   Login & Registration
+===================================== */
+
+body.auth-body {
+    background: #f3f4fb;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+
+/* Main Container */
+
+.auth-container {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 650px;
+
+    background: #ffffff;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =====================================
+   LEFT SIDE - BRANDING
+===================================== */
+
+.auth-brand {
+    background: linear-gradient(145deg, #5145cd, #8174ee);
+
+    color: #ffffff;
+
+    padding: 55px 45px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* StudyOrbit Brand Name */
+
+.brand-name {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+
+/* Brand Description */
+
+.auth-brand > p {
+    margin-top: 5px;
+    line-height: 1.7;
+    color: #e6e3ff;
+    font-size: 15px;
+}
+
+
+/* Illustration Section */
+
+.auth-illustration {
+    margin-top: auto;
+    margin-bottom: 45px;
+}
+
+.book-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.auth-illustration h2 {
+    color: #ffffff;
+    font-size: 32px;
+    line-height: 1.4;
+}
+
+.auth-illustration p {
+    margin-top: 15px;
+    line-height: 1.7;
+    color: #e6e3ff;
+    font-size: 15px;
+}
+
+
+/* =====================================
+   RIGHT SIDE - FORM SECTION
+===================================== */
+
+.auth-form-section {
+    padding: 55px 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* Form Header */
+
+.welcome-text {
+    color: #6558db;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.form-header h2 {
+    margin-top: 12px;
+    font-size: 28px;
+    color: #22243a;
+}
+
+.form-header p {
+    margin-top: 10px;
+    color: #77798b;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+
+/* Form Groups */
+
+.form-group {
+    margin-top: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+    color: #34354a;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid #dedfeb;
+    border-radius: 9px;
+
+    outline: none;
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #6558db;
+    box-shadow: 0 0 0 3px rgba(101, 88, 219, 0.1);
+}
+
+
+/* Submit Button */
+
+.auth-button {
+    width: 100%;
+    margin-top: 28px;
+    padding: 15px;
+
+    background: #6558db;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.auth-button:hover {
+    background: #5145cd;
+}
+
+
+/* Login Link */
+
+.login-link {
+    text-align: center;
+    margin-top: 25px;
+
+    color: #77798b;
+    font-size: 14px;
+}
+
+.login-link a,
+.alert a {
+    color: #6558db;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-link a:hover,
+.alert a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   ALERT MESSAGES
+===================================== */
+
+.alert {
+    margin-top: 20px;
+    padding: 13px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.alert.error {
+    background: #fff0f0;
+    color: #c62828;
+}
+
+.alert.success {
+    background: #edfff3;
+    color: #16834a;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    body.auth-body {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    .auth-container {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        min-height: auto;
+    }
+
+    .auth-brand {
+        padding: 35px 30px;
+    }
+
+    .brand-name {
+        font-size: 30px;
+    }
+
+    .auth-illustration {
+        margin-top: 45px;
+        margin-bottom: 10px;
+    }
+
+    .auth-illustration h2 {
+        font-size: 27px;
+    }
+
+    .auth-form-section {
+        padding: 35px 25px;
+    }
+
+}
+
+
+/* Smaller Mobile Screens */
+
+@media (max-width: 400px) {
+
+    body.auth-body {
+        padding: 10px;
+    }
+
+    .auth-brand {
+        padding: 25px 20px;
+    }
+
+    .auth-form-section {
+        padding: 30px 20px;
+    }
+
+}
